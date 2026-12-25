@@ -1,0 +1,20 @@
+{
+  "name": "recoma",
+  "package": "recoma",
+  "version": "1.0.0",
+  "title": "مكتبة recoma للغة APL",
+  "description": "مكتبة recoma للغة APL. كلمات عربية للغة APL تلف حزمة recoma.",
+  "entry": "recoma_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "recoma"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "recoma"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-recoma"
+}
