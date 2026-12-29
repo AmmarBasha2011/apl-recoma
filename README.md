@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة recoma للغة APL
 
 مكتبة recoma للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `recoma`.
